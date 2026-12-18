@@ -1,8 +1,5 @@
 
 
-
-Data professional bridging Data Science and Data Engineering. Experienced in building data pipelines, cloud analytics workflows, and customer analytics solutions using Python, SQL, Apache Airflow, Docker, BigQuery, and GCP. Passionate about turning business requirements into reliable data products and actionable insights.
-
 ---
 
 ## 🚀 Featured Projects
